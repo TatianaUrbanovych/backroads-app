@@ -24,7 +24,7 @@ const About = (): JSX.Element => {
             hidden gems. Leave the details to us, and focus entirely on enjoying
             the journey of a lifetime.
           </p>
-          <a href="#" className="btn">
+          <a href="#tours" className="btn">
             read more
           </a>
         </article>
